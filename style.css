@@ -1,0 +1,165 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #d9e3ee;
+  padding: 40px;
+}
+
+.abas {
+  margin-bottom: 20px;
+}
+
+.abas button {
+  background: #111024;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.abas button:hover {
+  background: #3a5068;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 500px;
+  position: relative;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  box-sizing: border-box;
+  background: white;
+}
+
+#sugestoes {
+  width: 100%;
+  background: #111024;
+  border-radius: 0 0 10px 10px;
+  overflow: hidden;
+  margin-top: 4px;
+  position: relative;
+  z-index: 10;
+}
+
+.item-sugestao {
+  padding: 15px;
+  color: white;
+  cursor: pointer;
+  border-bottom: 1px solid #24233a;
+  user-select: none;
+}
+
+.item-sugestao:hover {
+  background: #3a5068;
+}
+
+.item-sugestao strong {
+  pointer-events: none;
+}
+
+.item-sugestao span {
+  display: block;
+  color: #87e8ff;
+  margin-top: 5px;
+  pointer-events: none;
+}
+
+.item-lista {
+  background: white;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  width: 500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-lista span {
+  color: #007c89;
+}
+
+.botoes-item {
+  display: flex;
+  gap: 5px;
+}
+
+.item-lista button,
+.botao-gerar {
+  background: #111024;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.item-lista button:hover,
+.botao-gerar:hover {
+  background: #3a5068;
+}
+
+.botao-gerar {
+  margin-top: 20px;
+  padding: 12px 20px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  width: 550px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+}
+
+.topo-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.item-card {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-card:last-child {
+  border-bottom: none;
+}
+
+.item-card span {
+  color: #333;
+}
+
+.botao-excluir {
+  background: #c0392b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.botao-excluir:hover {
+  background: #a93226;
+}

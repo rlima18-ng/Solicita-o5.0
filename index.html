@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Compra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="abas">
+    <button onclick="abrirAba('lista')">Montar lista</button>
+    <button onclick="abrirAba('cards')">Ver cards</button>
+  </div>
+
+  <div id="abaLista">
+    <div class="box">
+      <label for="busca">Buscar Produto</label>
+
+      <input 
+        id="busca" 
+        type="text" 
+        placeholder="Digite o código ou descrição"
+        autocomplete="off"
+      >
+
+      <div id="sugestoes"></div>
+    </div>
+
+    <h2>Itens selecionados</h2>
+    <div id="lista"></div>
+
+    <button class="botao-gerar" onclick="gerarCard()">Gerar card</button>
+  </div>
+
+  <div id="abaCards" style="display: none;">
+    <h2>Cards criados</h2>
+    <div id="cardsCriados"></div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
